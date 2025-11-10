@@ -1,1 +1,23 @@
 /*  your css code here. If applicable */
+.container{
+	 display: grid;
+      grid-template-columns: repeat(40, 1fr); /* 40 columns */
+      grid-template-rows: repeat(20, 1fr);    /* 20 rows */
+     gap:1px;
+	width: 800px;
+      height: 400px;
+	background-color: black;
+     
+}
+.square{
+	 width: 10px;
+      height: 10px;
+      background-color: lightblue;
+      margin: 2px;
+     
+	
+}
+.square:hover {
+      background-color: coral;
+      transition: 1s;
+    }
